@@ -298,7 +298,19 @@ SendToFAQ('User-submitted',
     [
         'What would you say sets Beacon (the slugcat specifically) apart from Survivor or Watcher in what a cycle typically looks like? Is there any hurdles they may encounter?',
         'The Beacon\'s a tough campaign to complete cycles in, at least, typically. it\'s a challenge at heart. The Beacon is a Survivor-stats character. You could thrive or suffer depending on the circumstances. One thing that sets it apart from the rest is its unique tie to not being welcome within the cycle of all living things. Unlike Hunter, As it suffers, dying, over and over, refuses to give up. And in its time "alive", it is dissociated. One could call it a walking corpse. The Beacon\'s world is a mess, it\'s familiar but there\'s evidence of something greater throughout. The Beacon will frequently interact with the esoteric regions from PB. Whether or not it is affected by them is up to how events play out. But each death is a step in the right direction.'
-    ]
+    ],
+    [
+        'I recall that in an older version of PB Subterranean was blocked off and the Steam page said "We don\'t want you there", is it still inaccesible in the rewrite? If so, why and will there be another way to attain ascension? \n',
+        '<a target="_blank" href="https://pitchblackrewrite.tumblr.com/post/834641380860166144/are-you-still-blocking-off-the-void-sea?source=share">Answered on our devblog</a>'
+    ],
+    [
+      'Why does Beacon have the name they do, and has it\'s meaning changed as Pitch Black has evolved from them having flash bangs around their neck?\n',
+      'The name refers to the phrase "A Beacon of (hope, change, It can be up to interpretation what it is of)", whether that be literally or figuratively. It has evolved in the sense that the public perception of the character changes with context.' 
+    ],
+    [
+      'Will the original version of Pitch Black, or some sort of legacy version with Photomaniac, be available ever? Not because I expect story in this version, but curiosity of exploring using the other kitty. As a bonus question, its vague in the post as to what will come of Photomaniac, will he be featured as a non-playable? \n',
+      'Will the Beta be available again?: No. Will The Photomaniac become available in some form?: It\'s not gone forever, but they won\'t be in PB.'
+    ],
 )
 
 // END FAQ ------------------------------------------------------------------
